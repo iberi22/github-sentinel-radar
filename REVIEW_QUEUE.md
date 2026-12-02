@@ -1,12 +1,12 @@
 # 🔍 Cola de Revisión — Sentinel
-_Última actualización: 2026-11-30T18:54:27.287867+00:00_
-**Escaneados:** 71 · **Confiables:** 70 · **Sospechosos:** 1 · **Bloqueados:** 0 · **Umbral:** 60%
+_Última actualización: 2026-12-02T01:54:20.804296+00:00_
+**Escaneados:** 72 · **Confiables:** 71 · **Sospechosos:** 1 · **Bloqueados:** 0 · **Umbral:** 60%
 
 ## 🚨 Posibles bots
 
 | Usuario | Perfil | Vínculo | Confianza | Motivos | Estado |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `Connor9994` | [Connor9994](https://github.com/Connor9994) | follower | 45% | +veteran 8y; -extreme_ratio 52:1; +established 11226; +active_creator 23 | pending |
+| `Connor9994` | [Connor9994](https://github.com/Connor9994) | follower | 45% | +veteran 8y; -extreme_ratio 52:1; +established 11230; +active_creator 23 | pending |
 
 ## ✅ Confiables
 
@@ -16,7 +16,7 @@ _Última actualización: 2026-11-30T18:54:27.287867+00:00_
 | `Foxapet1980` | [Foxapet1980](https://github.com/Foxapet1980) | follower | 70% | +veteran 5y | pending |
 | `0KnowledgeNetwork` | [0KnowledgeNetwork](https://github.com/0KnowledgeNetwork) | following | 70% | +veteran 3y | pending |
 | `ProdFact` | [ProdFact](https://github.com/ProdFact) | following | 70% | +veteran 6y | pending |
-| `rtk-ai` | [rtk-ai](https://github.com/rtk-ai) | following | 70% | +established 841; +active_creator 12 | pending |
+| `rtk-ai` | [rtk-ai](https://github.com/rtk-ai) | following | 70% | +established 842; +active_creator 12 | pending |
 | `ZeroKnowledgeNetwork` | [ZeroKnowledgeNetwork](https://github.com/ZeroKnowledgeNetwork) | following | 70% | +veteran 2y | pending |
 | `fish-filet` | [fish-filet](https://github.com/fish-filet) | follower | 75% | +veteran 8y; +active_creator 21 | pending |
 | `guten-tag-100` | [guten-tag-100](https://github.com/guten-tag-100) | follower | 75% | +veteran 1y; +active_creator 197 | pending |
@@ -30,57 +30,58 @@ _Última actualización: 2026-11-30T18:54:27.287867+00:00_
 | `LeaderOnePro` | [LeaderOnePro](https://github.com/LeaderOnePro) | following | 75% | +veteran 3y; +active_creator 34 | pending |
 | `patrick-michelberger` | [patrick-michelberger](https://github.com/patrick-michelberger) | following | 75% | +veteran 14y; +active_creator 79 | pending |
 | `paucaro` | [paucaro](https://github.com/paucaro) | following | 75% | +veteran 11y; +active_creator 57 | pending |
-| `sydney-runkle` | [sydney-runkle](https://github.com/sydney-runkle) | following | 80% | +veteran 7y; +established 793 | pending |
-| `IDouble` | [IDouble](https://github.com/IDouble) | follower | 85% | +veteran 10y; +established 63285; +active_creator 61 | pending |
-| `StefanHritcu` | [StefanHritcu](https://github.com/StefanHritcu) | follower | 85% | +veteran 3y; +established 1314; +active_creator 41 | pending |
-| `tysoncung` | [tysoncung](https://github.com/tysoncung) | follower | 85% | +veteran 8y; +established 1020; +active_creator 463 | pending |
-| `valentynkit` | [valentynkit](https://github.com/valentynkit) | follower | 85% | +veteran 8y; +established 478; +active_creator 86 | pending |
+| `sydney-runkle` | [sydney-runkle](https://github.com/sydney-runkle) | following | 80% | +veteran 7y; +established 798 | pending |
+| `IDouble` | [IDouble](https://github.com/IDouble) | follower | 85% | +veteran 10y; +established 63313; +active_creator 61 | pending |
+| `StefanHritcu` | [StefanHritcu](https://github.com/StefanHritcu) | follower | 85% | +veteran 3y; +established 1316; +active_creator 41 | pending |
+| `tysoncung` | [tysoncung](https://github.com/tysoncung) | follower | 85% | +veteran 8y; +established 1027; +active_creator 463 | pending |
+| `valentynkit` | [valentynkit](https://github.com/valentynkit) | follower | 85% | +veteran 8y; +established 476; +active_creator 86 | pending |
 | `0x27` | [0x27](https://github.com/0x27) | following | 85% | +veteran 12y; +established 666; +active_creator 77 | pending |
-| `AndreaGriffiths11` | [AndreaGriffiths11](https://github.com/AndreaGriffiths11) | following | 85% | +veteran 10y; +established 1191; +active_creator 164 | pending |
-| `anomalyco` | [anomalyco](https://github.com/anomalyco) | following | 85% | +veteran 6y; +established 7669; +active_creator 93 | pending |
-| `coleam00` | [coleam00](https://github.com/coleam00) | following | 85% | +veteran 7y; +established 7677; +active_creator 87 | pending |
+| `AndreaGriffiths11` | [AndreaGriffiths11](https://github.com/AndreaGriffiths11) | following | 85% | +veteran 10y; +established 1189; +active_creator 164 | pending |
+| `anomalyco` | [anomalyco](https://github.com/anomalyco) | following | 85% | +veteran 6y; +established 7735; +active_creator 96 | pending |
+| `anthropics` | [anthropics](https://github.com/anthropics) | following | 85% | +veteran 5y; +established 102821; +active_creator 118 | pending |
+| `coleam00` | [coleam00](https://github.com/coleam00) | following | 85% | +veteran 7y; +established 7680; +active_creator 87 | pending |
 | `CyberPunkMetalHead` | [CyberPunkMetalHead](https://github.com/CyberPunkMetalHead) | following | 85% | +veteran 7y; +established 1555; +active_creator 37 | pending |
 | `dcramer` | [dcramer](https://github.com/dcramer) | following | 85% | +veteran 18y; +established 3481; +active_creator 250 | pending |
-| `dexhorthy` | [dexhorthy](https://github.com/dexhorthy) | following | 85% | +veteran 13y; +established 2354; +active_creator 164 | pending |
-| `dilums` | [dilums](https://github.com/dilums) | following | 85% | +veteran 8y; +established 2015; +active_creator 116 | pending |
+| `dexhorthy` | [dexhorthy](https://github.com/dexhorthy) | following | 85% | +veteran 13y; +established 2359; +active_creator 164 | pending |
+| `dilums` | [dilums](https://github.com/dilums) | following | 85% | +veteran 8y; +established 2058; +active_creator 116 | pending |
 | `DusKing1` | [DusKing1](https://github.com/DusKing1) | following | 85% | +veteran 9y; +established 109; +active_creator 82 | pending |
-| `educlopez` | [educlopez](https://github.com/educlopez) | following | 85% | +veteran 11y; +established 192; +active_creator 52 | pending |
-| `facebookresearch` | [facebookresearch](https://github.com/facebookresearch) | following | 85% | +veteran 10y; +established 38671; +active_creator 1478 | pending |
-| `fastai` | [fastai](https://github.com/fastai) | following | 85% | +veteran 10y; +established 5488; +active_creator 125 | pending |
-| `Fosowl` | [Fosowl](https://github.com/Fosowl) | following | 85% | +veteran 7y; +established 687; +active_creator 20 | pending |
-| `Gentleman-Programming` | [Gentleman-Programming](https://github.com/Gentleman-Programming) | following | 85% | +veteran 4y; +established 4402; +active_creator 91 | pending |
-| `google-gemini` | [google-gemini](https://github.com/google-gemini) | following | 85% | +veteran 2y; +established 16684; +active_creator 52 | pending |
+| `educlopez` | [educlopez](https://github.com/educlopez) | following | 85% | +veteran 11y; +established 191; +active_creator 52 | pending |
+| `facebookresearch` | [facebookresearch](https://github.com/facebookresearch) | following | 85% | +veteran 10y; +established 38688; +active_creator 1480 | pending |
+| `fastai` | [fastai](https://github.com/fastai) | following | 85% | +veteran 10y; +established 5490; +active_creator 125 | pending |
+| `Fosowl` | [Fosowl](https://github.com/Fosowl) | following | 85% | +veteran 7y; +established 688; +active_creator 20 | pending |
+| `Gentleman-Programming` | [Gentleman-Programming](https://github.com/Gentleman-Programming) | following | 85% | +veteran 4y; +established 4407; +active_creator 91 | pending |
+| `google-gemini` | [google-gemini](https://github.com/google-gemini) | following | 85% | +veteran 2y; +established 16743; +active_creator 52 | pending |
 | `guchangan1` | [guchangan1](https://github.com/guchangan1) | following | 85% | +veteran 7y; +established 299; +active_creator 11 | pending |
-| `hackermondev` | [hackermondev](https://github.com/hackermondev) | following | 85% | +veteran 6y; +established 1533; +active_creator 181 | pending |
-| `HackUnderway` | [HackUnderway](https://github.com/HackUnderway) | following | 85% | +veteran 5y; +established 570; +active_creator 46 | pending |
-| `HKUDS` | [HKUDS](https://github.com/HKUDS) | following | 85% | +veteran 4y; +established 14502; +active_creator 93 | pending |
+| `hackermondev` | [hackermondev](https://github.com/hackermondev) | following | 85% | +veteran 6y; +established 1535; +active_creator 181 | pending |
+| `HackUnderway` | [HackUnderway](https://github.com/HackUnderway) | following | 85% | +veteran 5y; +established 572; +active_creator 46 | pending |
+| `HKUDS` | [HKUDS](https://github.com/HKUDS) | following | 85% | +veteran 4y; +established 14524; +active_creator 93 | pending |
 | `jlengstorf` | [jlengstorf](https://github.com/jlengstorf) | following | 85% | +veteran 16y; +established 4460; +active_creator 496 | pending |
-| `langwatch` | [langwatch](https://github.com/langwatch) | following | 85% | +veteran 3y; +established 232; +active_creator 45 | pending |
-| `leaningtech` | [leaningtech](https://github.com/leaningtech) | following | 85% | +veteran 13y; +established 665; +active_creator 58 | pending |
+| `langwatch` | [langwatch](https://github.com/langwatch) | following | 85% | +veteran 3y; +established 235; +active_creator 46 | pending |
+| `leaningtech` | [leaningtech](https://github.com/leaningtech) | following | 85% | +veteran 13y; +established 666; +active_creator 58 | pending |
 | `lissy93` | [lissy93](https://github.com/lissy93) | following | 85% | +veteran 14y; +established 7630; +active_creator 131 | pending |
-| `lynx-family` | [lynx-family](https://github.com/lynx-family) | following | 85% | +veteran 1y; +established 2594; +active_creator 25 | pending |
+| `lynx-family` | [lynx-family](https://github.com/lynx-family) | following | 85% | +veteran 1y; +established 2595; +active_creator 25 | pending |
 | `marshtompsxd` | [marshtompsxd](https://github.com/marshtompsxd) | following | 85% | +veteran 10y; +established 143; +active_creator 18 | pending |
-| `MiaAI-Lab` | [MiaAI-Lab](https://github.com/MiaAI-Lab) | following | 85% | +veteran 5y; +established 2712; +active_creator 142 | pending |
-| `microsoft` | [microsoft](https://github.com/microsoft) | following | 85% | +veteran 12y; +established 134995; +active_creator 8509 | pending |
-| `midudev` | [midudev](https://github.com/midudev) | following | 85% | +veteran 14y; +established 40266; +active_creator 248 | pending |
-| `mtxr` | [mtxr](https://github.com/mtxr) | following | 85% | +veteran 15y; +established 457; +active_creator 73 | pending |
+| `MiaAI-Lab` | [MiaAI-Lab](https://github.com/MiaAI-Lab) | following | 85% | +veteran 5y; +established 2730; +active_creator 142 | pending |
+| `microsoft` | [microsoft](https://github.com/microsoft) | following | 85% | +veteran 12y; +established 135073; +active_creator 8512 | pending |
+| `midudev` | [midudev](https://github.com/midudev) | following | 85% | +veteran 14y; +established 40274; +active_creator 248 | pending |
+| `mtxr` | [mtxr](https://github.com/mtxr) | following | 85% | +veteran 15y; +established 459; +active_creator 74 | pending |
 | `paslandau` | [paslandau](https://github.com/paslandau) | following | 85% | +veteran 12y; +established 129; +active_creator 35 | pending |
-| `penberg` | [penberg](https://github.com/penberg) | following | 85% | +veteran 17y; +established 2046; +active_creator 46 | pending |
-| `playcanvas` | [playcanvas](https://github.com/playcanvas) | following | 85% | +veteran 15y; +established 5211; +active_creator 82 | pending |
-| `poteto` | [poteto](https://github.com/poteto) | following | 85% | +veteran 14y; +established 20983; +active_creator 85 | pending |
-| `rust-lang` | [rust-lang](https://github.com/rust-lang) | following | 85% | +veteran 13y; +established 19383; +active_creator 248 | pending |
+| `penberg` | [penberg](https://github.com/penberg) | following | 85% | +veteran 17y; +established 2047; +active_creator 46 | pending |
+| `playcanvas` | [playcanvas](https://github.com/playcanvas) | following | 85% | +veteran 15y; +established 5213; +active_creator 82 | pending |
+| `poteto` | [poteto](https://github.com/poteto) | following | 85% | +veteran 14y; +established 21250; +active_creator 85 | pending |
+| `rust-lang` | [rust-lang](https://github.com/rust-lang) | following | 85% | +veteran 13y; +established 19422; +active_creator 248 | pending |
 | `sebastian-hofstaetter` | [sebastian-hofstaetter](https://github.com/sebastian-hofstaetter) | following | 85% | +veteran 12y; +established 214; +active_creator 16 | pending |
 | `socrata` | [socrata](https://github.com/socrata) | following | 85% | +veteran 17y; +established 149; +active_creator 66 | pending |
-| `spite` | [spite](https://github.com/spite) | following | 85% | +veteran 15y; +established 2788; +active_creator 151 | pending |
-| `steipete` | [steipete](https://github.com/steipete) | following | 85% | +veteran 17y; +established 53716; +active_creator 228 | pending |
-| `thesysdev` | [thesysdev](https://github.com/thesysdev) | following | 85% | +veteran 2y; +established 346; +active_creator 30 | pending |
-| `torvalds` | [torvalds](https://github.com/torvalds) | following | 85% | +veteran 15y; +established 333813; +active_creator 13 | pending |
+| `spite` | [spite](https://github.com/spite) | following | 85% | +veteran 15y; +established 2790; +active_creator 151 | pending |
+| `steipete` | [steipete](https://github.com/steipete) | following | 85% | +veteran 17y; +established 53729; +active_creator 228 | pending |
+| `thesysdev` | [thesysdev](https://github.com/thesysdev) | following | 85% | +veteran 2y; +established 348; +active_creator 30 | pending |
+| `torvalds` | [torvalds](https://github.com/torvalds) | following | 85% | +veteran 15y; +established 334028; +active_creator 13 | pending |
 | `v2ray` | [v2ray](https://github.com/v2ray) | following | 85% | +veteran 11y; +established 1917; +active_creator 23 | pending |
 | `weincoder` | [weincoder](https://github.com/weincoder) | following | 85% | +veteran 9y; +established 193; +active_creator 98 | pending |
-| `worldcoin` | [worldcoin](https://github.com/worldcoin) | following | 85% | +veteran 6y; +established 8319; +active_creator 160 | pending |
+| `worldcoin` | [worldcoin](https://github.com/worldcoin) | following | 85% | +veteran 6y; +established 8318; +active_creator 160 | pending |
 | `yatendra2001` | [yatendra2001](https://github.com/yatendra2001) | following | 85% | +veteran 6y; +established 115; +active_creator 63 | pending |
 | `yichuan-w` | [yichuan-w](https://github.com/yichuan-w) | following | 85% | +veteran 6y; +established 567; +active_creator 84 | pending |
-| `zachary62` | [zachary62](https://github.com/zachary62) | following | 85% | +veteran 9y; +established 1806; +active_creator 99 | pending |
+| `zachary62` | [zachary62](https://github.com/zachary62) | following | 85% | +veteran 9y; +established 1808; +active_creator 99 | pending |
 | `zerodytrash` | [zerodytrash](https://github.com/zerodytrash) | following | 85% | +veteran 6y; +established 627; +active_creator 18 | pending |
 
 > *Este archivo es generado automáticamente por el workflow de revisión.*
