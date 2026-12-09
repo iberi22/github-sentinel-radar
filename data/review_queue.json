@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T17:59:50.170558+00:00",
+  "last_updated": "2026-12-09T20:27:55.655875+00:00",
   "totals": {
     "scanned": 70,
     "trusted": 69,
@@ -29,7 +29,7 @@
         },
         {
           "code": "established",
-          "detail": "11263",
+          "detail": "11262",
           "tone": "good"
         },
         {
@@ -39,10 +39,10 @@
         }
       ],
       "stats": {
-        "followers": 11263,
-        "following": 583245,
+        "followers": 11262,
+        "following": 583244,
         "public_repos": 23,
-        "age_days": 3118
+        "age_days": 3119
       }
     },
     {
@@ -64,7 +64,7 @@
         "followers": 1,
         "following": 3,
         "public_repos": 7,
-        "age_days": 2275
+        "age_days": 2276
       }
     },
     {
@@ -91,7 +91,7 @@
         "followers": 6,
         "following": 2,
         "public_repos": 21,
-        "age_days": 3178
+        "age_days": 3179
       }
     },
     {
@@ -113,7 +113,7 @@
         "followers": 1,
         "following": 3,
         "public_repos": 3,
-        "age_days": 2153
+        "age_days": 2154
       }
     },
     {
@@ -140,7 +140,7 @@
         "followers": 0,
         "following": 0,
         "public_repos": 197,
-        "age_days": 612
+        "age_days": 614
       }
     },
     {
@@ -159,7 +159,7 @@
         },
         {
           "code": "established",
-          "detail": "63559",
+          "detail": "63598",
           "tone": "good"
         },
         {
@@ -169,10 +169,10 @@
         }
       ],
       "stats": {
-        "followers": 63559,
-        "following": 613108,
+        "followers": 63598,
+        "following": 614591,
         "public_repos": 61,
-        "age_days": 3904
+        "age_days": 3905
       }
     },
     {
@@ -191,20 +191,20 @@
         },
         {
           "code": "established",
-          "detail": "18576",
+          "detail": "18617",
           "tone": "good"
         },
         {
           "code": "active_creator",
-          "detail": "7255",
+          "detail": "7314",
           "tone": "good"
         }
       ],
       "stats": {
-        "followers": 18576,
-        "following": 79891,
-        "public_repos": 7255,
-        "age_days": 5172
+        "followers": 18617,
+        "following": 77662,
+        "public_repos": 7314,
+        "age_days": 5173
       }
     },
     {
@@ -231,7 +231,7 @@
         "followers": 7,
         "following": 2,
         "public_repos": 27,
-        "age_days": 466
+        "age_days": 467
       }
     },
     {
@@ -258,7 +258,7 @@
         "followers": 1,
         "following": 7,
         "public_repos": 11,
-        "age_days": 512
+        "age_days": 513
       }
     },
     {
@@ -285,7 +285,7 @@
         "followers": 2,
         "following": 7,
         "public_repos": 12,
-        "age_days": 4674
+        "age_days": 4675
       }
     },
     {
@@ -317,7 +317,7 @@
         "followers": 1321,
         "following": 5759,
         "public_repos": 41,
-        "age_days": 1140
+        "age_days": 1142
       }
     },
     {
@@ -336,7 +336,7 @@
         },
         {
           "code": "established",
-          "detail": "1057",
+          "detail": "1056",
           "tone": "good"
         },
         {
@@ -346,10 +346,10 @@
         }
       ],
       "stats": {
-        "followers": 1057,
-        "following": 17346,
+        "followers": 1056,
+        "following": 17502,
         "public_repos": 463,
-        "age_days": 2933
+        "age_days": 2934
       }
     },
     {
@@ -376,7 +376,7 @@
         "followers": 37,
         "following": 50,
         "public_repos": 21,
-        "age_days": 4961
+        "age_days": 4962
       }
     },
     {
@@ -395,7 +395,7 @@
         },
         {
           "code": "established",
-          "detail": "479",
+          "detail": "482",
           "tone": "good"
         },
         {
@@ -405,10 +405,10 @@
         }
       ],
       "stats": {
-        "followers": 479,
+        "followers": 482,
         "following": 1911,
         "public_repos": 86,
-        "age_days": 3249
+        "age_days": 3251
       }
     },
     {
@@ -430,7 +430,7 @@
         "followers": 11,
         "following": 0,
         "public_repos": 2,
-        "age_days": 1103
+        "age_days": 1104
       }
     },
     {
@@ -462,7 +462,7 @@
         "followers": 666,
         "following": 33,
         "public_repos": 77,
-        "age_days": 4443
+        "age_days": 4444
       }
     },
     {
@@ -481,7 +481,7 @@
         },
         {
           "code": "established",
-          "detail": "1191",
+          "detail": "1190",
           "tone": "good"
         },
         {
@@ -491,10 +491,10 @@
         }
       ],
       "stats": {
-        "followers": 1191,
+        "followers": 1190,
         "following": 91,
         "public_repos": 164,
-        "age_days": 3787
+        "age_days": 3788
       }
     },
     {
@@ -513,20 +513,20 @@
         },
         {
           "code": "established",
-          "detail": "7926",
+          "detail": "7959",
           "tone": "good"
         },
         {
           "code": "active_creator",
-          "detail": "97",
+          "detail": "99",
           "tone": "good"
         }
       ],
       "stats": {
-        "followers": 7926,
+        "followers": 7959,
         "following": 0,
-        "public_repos": 97,
-        "age_days": 2374
+        "public_repos": 99,
+        "age_days": 2376
       }
     },
     {
@@ -545,20 +545,20 @@
         },
         {
           "code": "established",
-          "detail": "104538",
+          "detail": "104813",
           "tone": "good"
         },
         {
           "code": "active_creator",
-          "detail": "120",
+          "detail": "121",
           "tone": "good"
         }
       ],
       "stats": {
-        "followers": 104538,
+        "followers": 104813,
         "following": 0,
-        "public_repos": 120,
-        "age_days": 2179
+        "public_repos": 121,
+        "age_days": 2181
       }
     },
     {
@@ -585,7 +585,7 @@
         "followers": 39,
         "following": 11,
         "public_repos": 12,
-        "age_days": 5041
+        "age_days": 5042
       }
     },
     {
@@ -604,7 +604,7 @@
         },
         {
           "code": "established",
-          "detail": "7694",
+          "detail": "7700",
           "tone": "good"
         },
         {
@@ -614,10 +614,10 @@
         }
       ],
       "stats": {
-        "followers": 7694,
+        "followers": 7700,
         "following": 2,
         "public_repos": 87,
-        "age_days": 2865
+        "age_days": 2866
       }
     },
     {
@@ -649,7 +649,7 @@
         "followers": 1555,
         "following": 5,
         "public_repos": 37,
-        "age_days": 2924
+        "age_days": 2925
       }
     },
     {
@@ -681,7 +681,7 @@
         "followers": 3480,
         "following": 11,
         "public_repos": 250,
-        "age_days": 6665
+        "age_days": 6666
       }
     },
     {
@@ -700,7 +700,7 @@
         },
         {
           "code": "established",
-          "detail": "2376",
+          "detail": "2380",
           "tone": "good"
         },
         {
@@ -710,10 +710,10 @@
         }
       ],
       "stats": {
-        "followers": 2376,
+        "followers": 2380,
         "following": 48,
         "public_repos": 164,
-        "age_days": 5030
+        "age_days": 5032
       }
     },
     {
@@ -732,7 +732,7 @@
         },
         {
           "code": "established",
-          "detail": "2184",
+          "detail": "2201",
           "tone": "good"
         },
         {
@@ -742,10 +742,10 @@
         }
       ],
       "stats": {
-        "followers": 2184,
+        "followers": 2201,
         "following": 18,
         "public_repos": 116,
-        "age_days": 3070
+        "age_days": 3071
       }
     },
     {
@@ -777,7 +777,7 @@
         "followers": 109,
         "following": 140,
         "public_repos": 83,
-        "age_days": 3394
+        "age_days": 3395
       }
     },
     {
@@ -801,15 +801,15 @@
         },
         {
           "code": "active_creator",
-          "detail": "58",
+          "detail": "59",
           "tone": "good"
         }
       ],
       "stats": {
         "followers": 193,
         "following": 60,
-        "public_repos": 58,
-        "age_days": 4162
+        "public_repos": 59,
+        "age_days": 4163
       }
     },
     {
@@ -828,20 +828,20 @@
         },
         {
           "code": "established",
-          "detail": "38765",
+          "detail": "38787",
           "tone": "good"
         },
         {
           "code": "active_creator",
-          "detail": "1490",
+          "detail": "1493",
           "tone": "good"
         }
       ],
       "stats": {
-        "followers": 38765,
+        "followers": 38787,
         "following": 0,
-        "public_repos": 1490,
-        "age_days": 3966
+        "public_repos": 1493,
+        "age_days": 3968
       }
     },
     {
@@ -860,7 +860,7 @@
         },
         {
           "code": "established",
-          "detail": "5490",
+          "detail": "5491",
           "tone": "good"
         },
         {
@@ -870,10 +870,10 @@
         }
       ],
       "stats": {
-        "followers": 5490,
+        "followers": 5491,
         "following": 0,
         "public_repos": 125,
-        "age_days": 3793
+        "age_days": 3794
       }
     },
     {
@@ -905,7 +905,7 @@
         "followers": 690,
         "following": 41,
         "public_repos": 21,
-        "age_days": 2809
+        "age_days": 2810
       }
     },
     {
@@ -924,7 +924,7 @@
         },
         {
           "code": "established",
-          "detail": "4432",
+          "detail": "4438",
           "tone": "good"
         },
         {
@@ -934,10 +934,10 @@
         }
       ],
       "stats": {
-        "followers": 4432,
+        "followers": 4438,
         "following": 0,
         "public_repos": 91,
-        "age_days": 1798
+        "age_days": 1799
       }
     },
     {
@@ -969,7 +969,7 @@
         "followers": 299,
         "following": 39,
         "public_repos": 11,
-        "age_days": 2651
+        "age_days": 2652
       }
     },
     {
@@ -1001,7 +1001,7 @@
         "followers": 1538,
         "following": 36,
         "public_repos": 182,
-        "age_days": 2494
+        "age_days": 2495
       }
     },
     {
@@ -1033,7 +1033,7 @@
         "followers": 576,
         "following": 0,
         "public_repos": 46,
-        "age_days": 2192
+        "age_days": 2194
       }
     },
     {
@@ -1052,7 +1052,7 @@
         },
         {
           "code": "established",
-          "detail": "14673",
+          "detail": "14705",
           "tone": "good"
         },
         {
@@ -1062,10 +1062,10 @@
         }
       ],
       "stats": {
-        "followers": 14673,
+        "followers": 14705,
         "following": 0,
         "public_repos": 94,
-        "age_days": 1485
+        "age_days": 1486
       }
     },
     {
@@ -1092,7 +1092,7 @@
         "followers": 26,
         "following": 2,
         "public_repos": 17,
-        "age_days": 4409
+        "age_days": 4410
       }
     },
     {
@@ -1124,7 +1124,7 @@
         "followers": 4458,
         "following": 5,
         "public_repos": 496,
-        "age_days": 6210
+        "age_days": 6211
       }
     },
     {
@@ -1151,7 +1151,7 @@
         "followers": 74,
         "following": 4,
         "public_repos": 18,
-        "age_days": 4278
+        "age_days": 4280
       }
     },
     {
@@ -1176,9 +1176,9 @@
       ],
       "stats": {
         "followers": 83,
-        "following": 270,
+        "following": 259,
         "public_repos": 34,
-        "age_days": 1390
+        "age_days": 1391
       }
     },
     {
@@ -1210,7 +1210,7 @@
         "followers": 668,
         "following": 0,
         "public_repos": 59,
-        "age_days": 4788
+        "age_days": 4789
       }
     },
     {
@@ -1229,7 +1229,7 @@
         },
         {
           "code": "established",
-          "detail": "7635",
+          "detail": "7637",
           "tone": "good"
         },
         {
@@ -1239,10 +1239,10 @@
         }
       ],
       "stats": {
-        "followers": 7635,
+        "followers": 7637,
         "following": 161,
         "public_repos": 131,
-        "age_days": 5286
+        "age_days": 5287
       }
     },
     {
@@ -1274,7 +1274,7 @@
         "followers": 2598,
         "following": 0,
         "public_repos": 25,
-        "age_days": 650
+        "age_days": 651
       }
     },
     {
@@ -1293,7 +1293,7 @@
         },
         {
           "code": "established",
-          "detail": "143",
+          "detail": "144",
           "tone": "good"
         },
         {
@@ -1303,10 +1303,10 @@
         }
       ],
       "stats": {
-        "followers": 143,
+        "followers": 144,
         "following": 42,
         "public_repos": 18,
-        "age_days": 3782
+        "age_days": 3783
       }
     },
     {
@@ -1325,20 +1325,20 @@
         },
         {
           "code": "established",
-          "detail": "2804",
+          "detail": "2824",
           "tone": "good"
         },
         {
           "code": "active_creator",
-          "detail": "148",
+          "detail": "150",
           "tone": "good"
         }
       ],
       "stats": {
-        "followers": 2804,
+        "followers": 2824,
         "following": 49,
-        "public_repos": 148,
-        "age_days": 2055
+        "public_repos": 150,
+        "age_days": 2056
       }
     },
     {
@@ -1357,20 +1357,20 @@
         },
         {
           "code": "established",
-          "detail": "40315",
+          "detail": "40366",
           "tone": "good"
         },
         {
           "code": "active_creator",
-          "detail": "249",
+          "detail": "250",
           "tone": "good"
         }
       ],
       "stats": {
-        "followers": 40315,
+        "followers": 40366,
         "following": 2,
-        "public_repos": 249,
-        "age_days": 5374
+        "public_repos": 250,
+        "age_days": 5376
       }
     },
     {
@@ -1402,7 +1402,7 @@
         "followers": 458,
         "following": 21,
         "public_repos": 74,
-        "age_days": 5727
+        "age_days": 5728
       }
     },
     {
@@ -1434,7 +1434,7 @@
         "followers": 129,
         "following": 0,
         "public_repos": 35,
-        "age_days": 4575
+        "age_days": 4576
       }
     },
     {
@@ -1461,7 +1461,7 @@
         "followers": 78,
         "following": 83,
         "public_repos": 79,
-        "age_days": 5317
+        "age_days": 5319
       }
     },
     {
@@ -1488,7 +1488,7 @@
         "followers": 44,
         "following": 8,
         "public_repos": 57,
-        "age_days": 4121
+        "age_days": 4122
       }
     },
     {
@@ -1520,7 +1520,7 @@
         "followers": 2048,
         "following": 55,
         "public_repos": 46,
-        "age_days": 6424
+        "age_days": 6425
       }
     },
     {
@@ -1539,7 +1539,7 @@
         },
         {
           "code": "established",
-          "detail": "5231",
+          "detail": "5236",
           "tone": "good"
         },
         {
@@ -1549,10 +1549,10 @@
         }
       ],
       "stats": {
-        "followers": 5231,
+        "followers": 5236,
         "following": 0,
         "public_repos": 82,
-        "age_days": 5572
+        "age_days": 5573
       }
     },
     {
@@ -1571,7 +1571,7 @@
         },
         {
           "code": "established",
-          "detail": "22994",
+          "detail": "23320",
           "tone": "good"
         },
         {
@@ -1581,10 +1581,10 @@
         }
       ],
       "stats": {
-        "followers": 22994,
+        "followers": 23320,
         "following": 10,
         "public_repos": 85,
-        "age_days": 5426
+        "age_days": 5427
       }
     },
     {
@@ -1606,7 +1606,7 @@
         "followers": 2,
         "following": 0,
         "public_repos": 3,
-        "age_days": 2211
+        "age_days": 2213
       }
     },
     {
@@ -1620,7 +1620,7 @@
       "reasons": [
         {
           "code": "established",
-          "detail": "847",
+          "detail": "849",
           "tone": "good"
         },
         {
@@ -1630,10 +1630,10 @@
         }
       ],
       "stats": {
-        "followers": 847,
+        "followers": 849,
         "following": 0,
         "public_repos": 12,
-        "age_days": 312
+        "age_days": 313
       }
     },
     {
@@ -1652,7 +1652,7 @@
         },
         {
           "code": "established",
-          "detail": "19567",
+          "detail": "19588",
           "tone": "good"
         },
         {
@@ -1662,10 +1662,10 @@
         }
       ],
       "stats": {
-        "followers": 19567,
+        "followers": 19588,
         "following": 0,
         "public_repos": 248,
-        "age_days": 4836
+        "age_days": 4837
       }
     },
     {
@@ -1697,7 +1697,7 @@
         "followers": 214,
         "following": 0,
         "public_repos": 16,
-        "age_days": 4552
+        "age_days": 4553
       }
     },
     {
@@ -1729,7 +1729,7 @@
         "followers": 150,
         "following": 0,
         "public_repos": 66,
-        "age_days": 6495
+        "age_days": 6496
       }
     },
     {
@@ -1761,7 +1761,7 @@
         "followers": 2796,
         "following": 0,
         "public_repos": 152,
-        "age_days": 5716
+        "age_days": 5717
       }
     },
     {
@@ -1780,7 +1780,7 @@
         },
         {
           "code": "established",
-          "detail": "53781",
+          "detail": "53799",
           "tone": "good"
         },
         {
@@ -1790,10 +1790,10 @@
         }
       ],
       "stats": {
-        "followers": 53781,
+        "followers": 53799,
         "following": 110,
         "public_repos": 228,
-        "age_days": 6493
+        "age_days": 6494
       }
     },
     {
@@ -1820,7 +1820,7 @@
         "followers": 803,
         "following": 58,
         "public_repos": 8,
-        "age_days": 2667
+        "age_days": 2668
       }
     },
     {
@@ -1839,20 +1839,20 @@
         },
         {
           "code": "established",
-          "detail": "379",
+          "detail": "386",
           "tone": "good"
         },
         {
           "code": "active_creator",
-          "detail": "30",
+          "detail": "31",
           "tone": "good"
         }
       ],
       "stats": {
-        "followers": 379,
+        "followers": 386,
         "following": 0,
-        "public_repos": 30,
-        "age_days": 1071
+        "public_repos": 31,
+        "age_days": 1072
       }
     },
     {
@@ -1871,7 +1871,7 @@
         },
         {
           "code": "established",
-          "detail": "334417",
+          "detail": "334559",
           "tone": "good"
         },
         {
@@ -1881,10 +1881,10 @@
         }
       ],
       "stats": {
-        "followers": 334417,
+        "followers": 334559,
         "following": 0,
         "public_repos": 13,
-        "age_days": 5575
+        "age_days": 5576
       }
     },
     {
@@ -1916,7 +1916,7 @@
         "followers": 1916,
         "following": 0,
         "public_repos": 23,
-        "age_days": 4114
+        "age_days": 4115
       }
     },
     {
@@ -1948,7 +1948,7 @@
         "followers": 194,
         "following": 9,
         "public_repos": 98,
-        "age_days": 3617
+        "age_days": 3618
       }
     },
     {
@@ -1980,7 +1980,7 @@
         "followers": 8321,
         "following": 0,
         "public_repos": 161,
-        "age_days": 2491
+        "age_days": 2493
       }
     },
     {
@@ -2012,7 +2012,7 @@
         "followers": 115,
         "following": 19,
         "public_repos": 63,
-        "age_days": 2445
+        "age_days": 2446
       }
     },
     {
@@ -2044,7 +2044,7 @@
         "followers": 569,
         "following": 268,
         "public_repos": 84,
-        "age_days": 2228
+        "age_days": 2229
       }
     },
     {
@@ -2063,7 +2063,7 @@
         },
         {
           "code": "established",
-          "detail": "1829",
+          "detail": "1834",
           "tone": "good"
         },
         {
@@ -2073,10 +2073,10 @@
         }
       ],
       "stats": {
-        "followers": 1829,
+        "followers": 1834,
         "following": 3,
         "public_repos": 99,
-        "age_days": 3333
+        "age_days": 3334
       }
     },
     {
@@ -2108,7 +2108,7 @@
         "followers": 628,
         "following": 16,
         "public_repos": 18,
-        "age_days": 2539
+        "age_days": 2540
       }
     },
     {
@@ -2130,7 +2130,7 @@
         "followers": 17,
         "following": 0,
         "public_repos": 9,
-        "age_days": 965
+        "age_days": 966
       }
     }
   ]
