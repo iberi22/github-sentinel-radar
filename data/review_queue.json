@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-26T12:45:57.975410+00:00",
+  "last_updated": "2026-12-27T12:57:28.568358+00:00",
   "totals": {
-    "scanned": 71,
-    "trusted": 69,
+    "scanned": 47,
+    "trusted": 45,
     "suspicious": 2,
     "blocked": 0
   },
@@ -29,7 +29,7 @@
         },
         {
           "code": "established",
-          "detail": "11328",
+          "detail": "11337",
           "tone": "good"
         },
         {
@@ -39,10 +39,10 @@
         }
       ],
       "stats": {
-        "followers": 11328,
-        "following": 583178,
+        "followers": 11337,
+        "following": 583175,
         "public_repos": 23,
-        "age_days": 3136
+        "age_days": 3137
       }
     },
     {
@@ -64,7 +64,7 @@
         "followers": 1,
         "following": 3,
         "public_repos": 7,
-        "age_days": 2292
+        "age_days": 2293
       }
     },
     {
@@ -91,7 +91,7 @@
         "followers": 6,
         "following": 2,
         "public_repos": 21,
-        "age_days": 3196
+        "age_days": 3197
       }
     },
     {
@@ -113,7 +113,7 @@
         "followers": 1,
         "following": 3,
         "public_repos": 3,
-        "age_days": 2171
+        "age_days": 2172
       }
     },
     {
@@ -140,7 +140,7 @@
         "followers": 0,
         "following": 0,
         "public_repos": 197,
-        "age_days": 630
+        "age_days": 631
       }
     },
     {
@@ -159,25 +159,25 @@
         },
         {
           "code": "extreme_ratio",
-          "detail": "37:1",
+          "detail": "42:1",
           "tone": "bad"
         },
         {
           "code": "established",
-          "detail": "1163",
+          "detail": "1179",
           "tone": "good"
         },
         {
           "code": "active_creator",
-          "detail": "162",
+          "detail": "167",
           "tone": "good"
         }
       ],
       "stats": {
-        "followers": 1163,
-        "following": 43600,
-        "public_repos": 162,
-        "age_days": 4019
+        "followers": 1179,
+        "following": 49591,
+        "public_repos": 167,
+        "age_days": 4020
       }
     },
     {
@@ -196,7 +196,7 @@
         },
         {
           "code": "established",
-          "detail": "63949",
+          "detail": "64012",
           "tone": "good"
         },
         {
@@ -206,10 +206,10 @@
         }
       ],
       "stats": {
-        "followers": 63949,
-        "following": 617326,
+        "followers": 64012,
+        "following": 619492,
         "public_repos": 61,
-        "age_days": 3922
+        "age_days": 3923
       }
     },
     {
@@ -228,20 +228,20 @@
         },
         {
           "code": "established",
-          "detail": "19091",
+          "detail": "19127",
           "tone": "good"
         },
         {
           "code": "active_creator",
-          "detail": "8054",
+          "detail": "8132",
           "tone": "good"
         }
       ],
       "stats": {
-        "followers": 19091,
-        "following": 53780,
-        "public_repos": 8054,
-        "age_days": 5190
+        "followers": 19127,
+        "following": 54097,
+        "public_repos": 8132,
+        "age_days": 5191
       }
     },
     {
@@ -268,7 +268,7 @@
         "followers": 7,
         "following": 2,
         "public_repos": 29,
-        "age_days": 483
+        "age_days": 484
       }
     },
     {
@@ -295,7 +295,7 @@
         "followers": 1,
         "following": 7,
         "public_repos": 15,
-        "age_days": 530
+        "age_days": 531
       }
     },
     {
@@ -322,7 +322,7 @@
         "followers": 3,
         "following": 7,
         "public_repos": 12,
-        "age_days": 4691
+        "age_days": 4692
       }
     },
     {
@@ -341,7 +341,7 @@
         },
         {
           "code": "established",
-          "detail": "1326",
+          "detail": "1325",
           "tone": "good"
         },
         {
@@ -351,10 +351,10 @@
         }
       ],
       "stats": {
-        "followers": 1326,
+        "followers": 1325,
         "following": 5761,
         "public_repos": 41,
-        "age_days": 1158
+        "age_days": 1159
       }
     },
     {
@@ -373,7 +373,7 @@
         },
         {
           "code": "established",
-          "detail": "1178",
+          "detail": "1185",
           "tone": "good"
         },
         {
@@ -383,10 +383,10 @@
         }
       ],
       "stats": {
-        "followers": 1178,
-        "following": 19702,
+        "followers": 1185,
+        "following": 19804,
         "public_repos": 465,
-        "age_days": 2951
+        "age_days": 2952
       }
     },
     {
@@ -413,7 +413,7 @@
         "followers": 36,
         "following": 49,
         "public_repos": 23,
-        "age_days": 4979
+        "age_days": 4980
       }
     },
     {
@@ -432,7 +432,7 @@
         },
         {
           "code": "established",
-          "detail": "486",
+          "detail": "487",
           "tone": "good"
         },
         {
@@ -442,10 +442,10 @@
         }
       ],
       "stats": {
-        "followers": 486,
+        "followers": 487,
         "following": 1897,
         "public_repos": 86,
-        "age_days": 3267
+        "age_days": 3268
       }
     },
     {
@@ -467,71 +467,7 @@
         "followers": 11,
         "following": 0,
         "public_repos": 2,
-        "age_days": 1121
-      }
-    },
-    {
-      "login": "0x27",
-      "profile_url": "https://github.com/0x27",
-      "direction": "following",
-      "trust": 85,
-      "verdict": "trusted",
-      "status": "pending",
-      "blocked_at": null,
-      "reasons": [
-        {
-          "code": "veteran",
-          "detail": "12y",
-          "tone": "good"
-        },
-        {
-          "code": "established",
-          "detail": "666",
-          "tone": "good"
-        },
-        {
-          "code": "active_creator",
-          "detail": "77",
-          "tone": "good"
-        }
-      ],
-      "stats": {
-        "followers": 666,
-        "following": 33,
-        "public_repos": 77,
-        "age_days": 4461
-      }
-    },
-    {
-      "login": "AndreaGriffiths11",
-      "profile_url": "https://github.com/AndreaGriffiths11",
-      "direction": "following",
-      "trust": 85,
-      "verdict": "trusted",
-      "status": "pending",
-      "blocked_at": null,
-      "reasons": [
-        {
-          "code": "veteran",
-          "detail": "10y",
-          "tone": "good"
-        },
-        {
-          "code": "established",
-          "detail": "1191",
-          "tone": "good"
-        },
-        {
-          "code": "active_creator",
-          "detail": "166",
-          "tone": "good"
-        }
-      ],
-      "stats": {
-        "followers": 1191,
-        "following": 91,
-        "public_repos": 166,
-        "age_days": 3804
+        "age_days": 1122
       }
     },
     {
@@ -550,20 +486,20 @@
         },
         {
           "code": "established",
-          "detail": "9215",
+          "detail": "9418",
           "tone": "good"
         },
         {
           "code": "active_creator",
-          "detail": "114",
+          "detail": "115",
           "tone": "good"
         }
       ],
       "stats": {
-        "followers": 9215,
+        "followers": 9418,
         "following": 0,
-        "public_repos": 114,
-        "age_days": 2392
+        "public_repos": 115,
+        "age_days": 2393
       }
     },
     {
@@ -582,7 +518,7 @@
         },
         {
           "code": "established",
-          "detail": "111684",
+          "detail": "111964",
           "tone": "good"
         },
         {
@@ -592,10 +528,10 @@
         }
       ],
       "stats": {
-        "followers": 111684,
+        "followers": 111964,
         "following": 0,
         "public_repos": 125,
-        "age_days": 2197
+        "age_days": 2198
       }
     },
     {
@@ -622,39 +558,7 @@
         "followers": 39,
         "following": 11,
         "public_repos": 12,
-        "age_days": 5058
-      }
-    },
-    {
-      "login": "coleam00",
-      "profile_url": "https://github.com/coleam00",
-      "direction": "following",
-      "trust": 85,
-      "verdict": "trusted",
-      "status": "pending",
-      "blocked_at": null,
-      "reasons": [
-        {
-          "code": "veteran",
-          "detail": "7y",
-          "tone": "good"
-        },
-        {
-          "code": "established",
-          "detail": "7731",
-          "tone": "good"
-        },
-        {
-          "code": "active_creator",
-          "detail": "89",
-          "tone": "good"
-        }
-      ],
-      "stats": {
-        "followers": 7731,
-        "following": 2,
-        "public_repos": 89,
-        "age_days": 2883
+        "age_days": 5059
       }
     },
     {
@@ -686,7 +590,7 @@
         "followers": 1553,
         "following": 5,
         "public_repos": 39,
-        "age_days": 2941
+        "age_days": 2942
       }
     },
     {
@@ -705,7 +609,7 @@
         },
         {
           "code": "established",
-          "detail": "3498",
+          "detail": "3499",
           "tone": "good"
         },
         {
@@ -715,10 +619,10 @@
         }
       ],
       "stats": {
-        "followers": 3498,
+        "followers": 3499,
         "following": 11,
         "public_repos": 256,
-        "age_days": 6683
+        "age_days": 6684
       }
     },
     {
@@ -737,7 +641,7 @@
         },
         {
           "code": "established",
-          "detail": "2405",
+          "detail": "2409",
           "tone": "good"
         },
         {
@@ -747,10 +651,10 @@
         }
       ],
       "stats": {
-        "followers": 2405,
+        "followers": 2409,
         "following": 48,
         "public_repos": 165,
-        "age_days": 5048
+        "age_days": 5049
       }
     },
     {
@@ -769,7 +673,7 @@
         },
         {
           "code": "established",
-          "detail": "2449",
+          "detail": "2460",
           "tone": "good"
         },
         {
@@ -779,74 +683,10 @@
         }
       ],
       "stats": {
-        "followers": 2449,
+        "followers": 2460,
         "following": 18,
         "public_repos": 116,
-        "age_days": 3088
-      }
-    },
-    {
-      "login": "DusKing1",
-      "profile_url": "https://github.com/DusKing1",
-      "direction": "following",
-      "trust": 85,
-      "verdict": "trusted",
-      "status": "pending",
-      "blocked_at": null,
-      "reasons": [
-        {
-          "code": "veteran",
-          "detail": "9y",
-          "tone": "good"
-        },
-        {
-          "code": "established",
-          "detail": "109",
-          "tone": "good"
-        },
-        {
-          "code": "active_creator",
-          "detail": "84",
-          "tone": "good"
-        }
-      ],
-      "stats": {
-        "followers": 109,
-        "following": 140,
-        "public_repos": 84,
-        "age_days": 3411
-      }
-    },
-    {
-      "login": "educlopez",
-      "profile_url": "https://github.com/educlopez",
-      "direction": "following",
-      "trust": 85,
-      "verdict": "trusted",
-      "status": "pending",
-      "blocked_at": null,
-      "reasons": [
-        {
-          "code": "veteran",
-          "detail": "11y",
-          "tone": "good"
-        },
-        {
-          "code": "established",
-          "detail": "196",
-          "tone": "good"
-        },
-        {
-          "code": "active_creator",
-          "detail": "64",
-          "tone": "good"
-        }
-      ],
-      "stats": {
-        "followers": 196,
-        "following": 60,
-        "public_repos": 64,
-        "age_days": 4180
+        "age_days": 3089
       }
     },
     {
@@ -865,7 +705,7 @@
         },
         {
           "code": "established",
-          "detail": "39199",
+          "detail": "39218",
           "tone": "good"
         },
         {
@@ -875,74 +715,10 @@
         }
       ],
       "stats": {
-        "followers": 39199,
+        "followers": 39218,
         "following": 0,
         "public_repos": 1543,
-        "age_days": 3984
-      }
-    },
-    {
-      "login": "fastai",
-      "profile_url": "https://github.com/fastai",
-      "direction": "following",
-      "trust": 85,
-      "verdict": "trusted",
-      "status": "pending",
-      "blocked_at": null,
-      "reasons": [
-        {
-          "code": "veteran",
-          "detail": "10y",
-          "tone": "good"
-        },
-        {
-          "code": "established",
-          "detail": "5525",
-          "tone": "good"
-        },
-        {
-          "code": "active_creator",
-          "detail": "125",
-          "tone": "good"
-        }
-      ],
-      "stats": {
-        "followers": 5525,
-        "following": 0,
-        "public_repos": 125,
-        "age_days": 3811
-      }
-    },
-    {
-      "login": "Fosowl",
-      "profile_url": "https://github.com/Fosowl",
-      "direction": "following",
-      "trust": 85,
-      "verdict": "trusted",
-      "status": "pending",
-      "blocked_at": null,
-      "reasons": [
-        {
-          "code": "veteran",
-          "detail": "7y",
-          "tone": "good"
-        },
-        {
-          "code": "established",
-          "detail": "696",
-          "tone": "good"
-        },
-        {
-          "code": "active_creator",
-          "detail": "21",
-          "tone": "good"
-        }
-      ],
-      "stats": {
-        "followers": 696,
-        "following": 41,
-        "public_repos": 21,
-        "age_days": 2827
+        "age_days": 3985
       }
     },
     {
@@ -961,7 +737,7 @@
         },
         {
           "code": "established",
-          "detail": "4487",
+          "detail": "4491",
           "tone": "good"
         },
         {
@@ -971,10 +747,10 @@
         }
       ],
       "stats": {
-        "followers": 4487,
+        "followers": 4491,
         "following": 0,
         "public_repos": 94,
-        "age_days": 1816
+        "age_days": 1817
       }
     },
     {
@@ -993,7 +769,7 @@
         },
         {
           "code": "established",
-          "detail": "299",
+          "detail": "301",
           "tone": "good"
         },
         {
@@ -1003,133 +779,10 @@
         }
       ],
       "stats": {
-        "followers": 299,
+        "followers": 301,
         "following": 39,
         "public_repos": 11,
-        "age_days": 2668
-      }
-    },
-    {
-      "login": "hackermondev",
-      "profile_url": "https://github.com/hackermondev",
-      "direction": "following",
-      "trust": 85,
-      "verdict": "trusted",
-      "status": "pending",
-      "blocked_at": null,
-      "reasons": [
-        {
-          "code": "veteran",
-          "detail": "6y",
-          "tone": "good"
-        },
-        {
-          "code": "established",
-          "detail": "1545",
-          "tone": "good"
-        },
-        {
-          "code": "active_creator",
-          "detail": "184",
-          "tone": "good"
-        }
-      ],
-      "stats": {
-        "followers": 1545,
-        "following": 36,
-        "public_repos": 184,
-        "age_days": 2512
-      }
-    },
-    {
-      "login": "HackUnderway",
-      "profile_url": "https://github.com/HackUnderway",
-      "direction": "following",
-      "trust": 85,
-      "verdict": "trusted",
-      "status": "pending",
-      "blocked_at": null,
-      "reasons": [
-        {
-          "code": "veteran",
-          "detail": "6y",
-          "tone": "good"
-        },
-        {
-          "code": "established",
-          "detail": "591",
-          "tone": "good"
-        },
-        {
-          "code": "active_creator",
-          "detail": "46",
-          "tone": "good"
-        }
-      ],
-      "stats": {
-        "followers": 591,
-        "following": 0,
-        "public_repos": 46,
-        "age_days": 2210
-      }
-    },
-    {
-      "login": "HKUDS",
-      "profile_url": "https://github.com/HKUDS",
-      "direction": "following",
-      "trust": 85,
-      "verdict": "trusted",
-      "status": "pending",
-      "blocked_at": null,
-      "reasons": [
-        {
-          "code": "veteran",
-          "detail": "4y",
-          "tone": "good"
-        },
-        {
-          "code": "established",
-          "detail": "15036",
-          "tone": "good"
-        },
-        {
-          "code": "active_creator",
-          "detail": "94",
-          "tone": "good"
-        }
-      ],
-      "stats": {
-        "followers": 15036,
-        "following": 0,
-        "public_repos": 94,
-        "age_days": 1503
-      }
-    },
-    {
-      "login": "isuzu-shiranui",
-      "profile_url": "https://github.com/isuzu-shiranui",
-      "direction": "following",
-      "trust": 75,
-      "verdict": "trusted",
-      "status": "pending",
-      "blocked_at": null,
-      "reasons": [
-        {
-          "code": "veteran",
-          "detail": "12y",
-          "tone": "good"
-        },
-        {
-          "code": "active_creator",
-          "detail": "17",
-          "tone": "good"
-        }
-      ],
-      "stats": {
-        "followers": 26,
-        "following": 2,
-        "public_repos": 17,
-        "age_days": 4427
+        "age_days": 2669
       }
     },
     {
@@ -1161,93 +814,7 @@
         "followers": 4454,
         "following": 5,
         "public_repos": 496,
-        "age_days": 6228
-      }
-    },
-    {
-      "login": "jyopari",
-      "profile_url": "https://github.com/jyopari",
-      "direction": "following",
-      "trust": 75,
-      "verdict": "trusted",
-      "status": "pending",
-      "blocked_at": null,
-      "reasons": [
-        {
-          "code": "veteran",
-          "detail": "11y",
-          "tone": "good"
-        },
-        {
-          "code": "active_creator",
-          "detail": "18",
-          "tone": "good"
-        }
-      ],
-      "stats": {
-        "followers": 73,
-        "following": 4,
-        "public_repos": 18,
-        "age_days": 4296
-      }
-    },
-    {
-      "login": "LeaderOnePro",
-      "profile_url": "https://github.com/LeaderOnePro",
-      "direction": "following",
-      "trust": 75,
-      "verdict": "trusted",
-      "status": "pending",
-      "blocked_at": null,
-      "reasons": [
-        {
-          "code": "veteran",
-          "detail": "3y",
-          "tone": "good"
-        },
-        {
-          "code": "active_creator",
-          "detail": "34",
-          "tone": "good"
-        }
-      ],
-      "stats": {
-        "followers": 81,
-        "following": 259,
-        "public_repos": 34,
-        "age_days": 1408
-      }
-    },
-    {
-      "login": "leaningtech",
-      "profile_url": "https://github.com/leaningtech",
-      "direction": "following",
-      "trust": 85,
-      "verdict": "trusted",
-      "status": "pending",
-      "blocked_at": null,
-      "reasons": [
-        {
-          "code": "veteran",
-          "detail": "13y",
-          "tone": "good"
-        },
-        {
-          "code": "established",
-          "detail": "671",
-          "tone": "good"
-        },
-        {
-          "code": "active_creator",
-          "detail": "59",
-          "tone": "good"
-        }
-      ],
-      "stats": {
-        "followers": 671,
-        "following": 0,
-        "public_repos": 59,
-        "age_days": 4805
+        "age_days": 6229
       }
     },
     {
@@ -1266,7 +833,7 @@
         },
         {
           "code": "established",
-          "detail": "7927",
+          "detail": "8128",
           "tone": "good"
         },
         {
@@ -1276,10 +843,10 @@
         }
       ],
       "stats": {
-        "followers": 7927,
+        "followers": 8128,
         "following": 161,
         "public_repos": 133,
-        "age_days": 5303
+        "age_days": 5304
       }
     },
     {
@@ -1298,7 +865,7 @@
         },
         {
           "code": "established",
-          "detail": "2603",
+          "detail": "2602",
           "tone": "good"
         },
         {
@@ -1308,42 +875,10 @@
         }
       ],
       "stats": {
-        "followers": 2603,
+        "followers": 2602,
         "following": 0,
         "public_repos": 25,
-        "age_days": 668
-      }
-    },
-    {
-      "login": "marshtompsxd",
-      "profile_url": "https://github.com/marshtompsxd",
-      "direction": "following",
-      "trust": 85,
-      "verdict": "trusted",
-      "status": "pending",
-      "blocked_at": null,
-      "reasons": [
-        {
-          "code": "veteran",
-          "detail": "10y",
-          "tone": "good"
-        },
-        {
-          "code": "established",
-          "detail": "145",
-          "tone": "good"
-        },
-        {
-          "code": "active_creator",
-          "detail": "18",
-          "tone": "good"
-        }
-      ],
-      "stats": {
-        "followers": 145,
-        "following": 42,
-        "public_repos": 18,
-        "age_days": 3799
+        "age_days": 669
       }
     },
     {
@@ -1362,7 +897,7 @@
         },
         {
           "code": "established",
-          "detail": "3058",
+          "detail": "3072",
           "tone": "good"
         },
         {
@@ -1372,10 +907,10 @@
         }
       ],
       "stats": {
-        "followers": 3058,
+        "followers": 3072,
         "following": 50,
         "public_repos": 159,
-        "age_days": 2073
+        "age_days": 2074
       }
     },
     {
@@ -1394,7 +929,7 @@
         },
         {
           "code": "established",
-          "detail": "40570",
+          "detail": "40575",
           "tone": "good"
         },
         {
@@ -1404,10 +939,10 @@
         }
       ],
       "stats": {
-        "followers": 40570,
+        "followers": 40575,
         "following": 2,
         "public_repos": 254,
-        "age_days": 5392
+        "age_days": 5393
       }
     },
     {
@@ -1439,7 +974,7 @@
         "followers": 458,
         "following": 21,
         "public_repos": 74,
-        "age_days": 5745
+        "age_days": 5746
       }
     },
     {
@@ -1471,7 +1006,7 @@
         "followers": 129,
         "following": 0,
         "public_repos": 35,
-        "age_days": 4592
+        "age_days": 4593
       }
     },
     {
@@ -1498,7 +1033,7 @@
         "followers": 77,
         "following": 83,
         "public_repos": 79,
-        "age_days": 5335
+        "age_days": 5336
       }
     },
     {
@@ -1525,71 +1060,7 @@
         "followers": 44,
         "following": 8,
         "public_repos": 57,
-        "age_days": 4138
-      }
-    },
-    {
-      "login": "penberg",
-      "profile_url": "https://github.com/penberg",
-      "direction": "following",
-      "trust": 85,
-      "verdict": "trusted",
-      "status": "pending",
-      "blocked_at": null,
-      "reasons": [
-        {
-          "code": "veteran",
-          "detail": "17y",
-          "tone": "good"
-        },
-        {
-          "code": "established",
-          "detail": "2051",
-          "tone": "good"
-        },
-        {
-          "code": "active_creator",
-          "detail": "45",
-          "tone": "good"
-        }
-      ],
-      "stats": {
-        "followers": 2051,
-        "following": 55,
-        "public_repos": 45,
-        "age_days": 6442
-      }
-    },
-    {
-      "login": "playcanvas",
-      "profile_url": "https://github.com/playcanvas",
-      "direction": "following",
-      "trust": 85,
-      "verdict": "trusted",
-      "status": "pending",
-      "blocked_at": null,
-      "reasons": [
-        {
-          "code": "veteran",
-          "detail": "15y",
-          "tone": "good"
-        },
-        {
-          "code": "established",
-          "detail": "5282",
-          "tone": "good"
-        },
-        {
-          "code": "active_creator",
-          "detail": "83",
-          "tone": "good"
-        }
-      ],
-      "stats": {
-        "followers": 5282,
-        "following": 0,
-        "public_repos": 83,
-        "age_days": 5589
+        "age_days": 4139
       }
     },
     {
@@ -1608,7 +1079,7 @@
         },
         {
           "code": "established",
-          "detail": "29553",
+          "detail": "29835",
           "tone": "good"
         },
         {
@@ -1618,32 +1089,10 @@
         }
       ],
       "stats": {
-        "followers": 29553,
+        "followers": 29835,
         "following": 10,
         "public_repos": 86,
-        "age_days": 5444
-      }
-    },
-    {
-      "login": "ProdFact",
-      "profile_url": "https://github.com/ProdFact",
-      "direction": "following",
-      "trust": 70,
-      "verdict": "trusted",
-      "status": "pending",
-      "blocked_at": null,
-      "reasons": [
-        {
-          "code": "veteran",
-          "detail": "6y",
-          "tone": "good"
-        }
-      ],
-      "stats": {
-        "followers": 2,
-        "following": 0,
-        "public_repos": 3,
-        "age_days": 2229
+        "age_days": 5445
       }
     },
     {
@@ -1657,7 +1106,7 @@
       "reasons": [
         {
           "code": "established",
-          "detail": "869",
+          "detail": "871",
           "tone": "good"
         },
         {
@@ -1667,74 +1116,10 @@
         }
       ],
       "stats": {
-        "followers": 869,
+        "followers": 871,
         "following": 0,
         "public_repos": 12,
-        "age_days": 329
-      }
-    },
-    {
-      "login": "rust-lang",
-      "profile_url": "https://github.com/rust-lang",
-      "direction": "following",
-      "trust": 85,
-      "verdict": "trusted",
-      "status": "pending",
-      "blocked_at": null,
-      "reasons": [
-        {
-          "code": "veteran",
-          "detail": "13y",
-          "tone": "good"
-        },
-        {
-          "code": "established",
-          "detail": "19863",
-          "tone": "good"
-        },
-        {
-          "code": "active_creator",
-          "detail": "249",
-          "tone": "good"
-        }
-      ],
-      "stats": {
-        "followers": 19863,
-        "following": 0,
-        "public_repos": 249,
-        "age_days": 4854
-      }
-    },
-    {
-      "login": "sebastian-hofstaetter",
-      "profile_url": "https://github.com/sebastian-hofstaetter",
-      "direction": "following",
-      "trust": 85,
-      "verdict": "trusted",
-      "status": "pending",
-      "blocked_at": null,
-      "reasons": [
-        {
-          "code": "veteran",
-          "detail": "12y",
-          "tone": "good"
-        },
-        {
-          "code": "established",
-          "detail": "214",
-          "tone": "good"
-        },
-        {
-          "code": "active_creator",
-          "detail": "16",
-          "tone": "good"
-        }
-      ],
-      "stats": {
-        "followers": 214,
-        "following": 0,
-        "public_repos": 16,
-        "age_days": 4570
+        "age_days": 330
       }
     },
     {
@@ -1766,7 +1151,7 @@
         "followers": 153,
         "following": 0,
         "public_repos": 66,
-        "age_days": 6513
+        "age_days": 6514
       }
     },
     {
@@ -1798,7 +1183,7 @@
         "followers": 2806,
         "following": 0,
         "public_repos": 152,
-        "age_days": 5733
+        "age_days": 5734
       }
     },
     {
@@ -1817,7 +1202,7 @@
         },
         {
           "code": "established",
-          "detail": "53961",
+          "detail": "53972",
           "tone": "good"
         },
         {
@@ -1827,10 +1212,10 @@
         }
       ],
       "stats": {
-        "followers": 53961,
+        "followers": 53972,
         "following": 110,
         "public_repos": 229,
-        "age_days": 6511
+        "age_days": 6512
       }
     },
     {
@@ -1857,39 +1242,7 @@
         "followers": 807,
         "following": 58,
         "public_repos": 8,
-        "age_days": 2684
-      }
-    },
-    {
-      "login": "thesysdev",
-      "profile_url": "https://github.com/thesysdev",
-      "direction": "following",
-      "trust": 85,
-      "verdict": "trusted",
-      "status": "pending",
-      "blocked_at": null,
-      "reasons": [
-        {
-          "code": "veteran",
-          "detail": "2y",
-          "tone": "good"
-        },
-        {
-          "code": "established",
-          "detail": "411",
-          "tone": "good"
-        },
-        {
-          "code": "active_creator",
-          "detail": "31",
-          "tone": "good"
-        }
-      ],
-      "stats": {
-        "followers": 411,
-        "following": 0,
-        "public_repos": 31,
-        "age_days": 1089
+        "age_days": 2685
       }
     },
     {
@@ -1908,7 +1261,7 @@
         },
         {
           "code": "established",
-          "detail": "335764",
+          "detail": "335934",
           "tone": "good"
         },
         {
@@ -1918,106 +1271,10 @@
         }
       ],
       "stats": {
-        "followers": 335764,
+        "followers": 335934,
         "following": 0,
         "public_repos": 13,
-        "age_days": 5592
-      }
-    },
-    {
-      "login": "v2ray",
-      "profile_url": "https://github.com/v2ray",
-      "direction": "following",
-      "trust": 85,
-      "verdict": "trusted",
-      "status": "pending",
-      "blocked_at": null,
-      "reasons": [
-        {
-          "code": "veteran",
-          "detail": "11y",
-          "tone": "good"
-        },
-        {
-          "code": "established",
-          "detail": "1918",
-          "tone": "good"
-        },
-        {
-          "code": "active_creator",
-          "detail": "23",
-          "tone": "good"
-        }
-      ],
-      "stats": {
-        "followers": 1918,
-        "following": 0,
-        "public_repos": 23,
-        "age_days": 4131
-      }
-    },
-    {
-      "login": "weincoder",
-      "profile_url": "https://github.com/weincoder",
-      "direction": "following",
-      "trust": 85,
-      "verdict": "trusted",
-      "status": "pending",
-      "blocked_at": null,
-      "reasons": [
-        {
-          "code": "veteran",
-          "detail": "9y",
-          "tone": "good"
-        },
-        {
-          "code": "established",
-          "detail": "195",
-          "tone": "good"
-        },
-        {
-          "code": "active_creator",
-          "detail": "98",
-          "tone": "good"
-        }
-      ],
-      "stats": {
-        "followers": 195,
-        "following": 9,
-        "public_repos": 98,
-        "age_days": 3635
-      }
-    },
-    {
-      "login": "worldcoin",
-      "profile_url": "https://github.com/worldcoin",
-      "direction": "following",
-      "trust": 85,
-      "verdict": "trusted",
-      "status": "pending",
-      "blocked_at": null,
-      "reasons": [
-        {
-          "code": "veteran",
-          "detail": "6y",
-          "tone": "good"
-        },
-        {
-          "code": "established",
-          "detail": "8330",
-          "tone": "good"
-        },
-        {
-          "code": "active_creator",
-          "detail": "160",
-          "tone": "good"
-        }
-      ],
-      "stats": {
-        "followers": 8330,
-        "following": 0,
-        "public_repos": 160,
-        "age_days": 2509
+        "age_days": 5593
       }
     },
     {
@@ -2049,7 +1306,7 @@
         "followers": 115,
         "following": 19,
         "public_repos": 63,
-        "age_days": 2463
+        "age_days": 2464
       }
     },
     {
@@ -2081,7 +1338,7 @@
         "followers": 568,
         "following": 268,
         "public_repos": 85,
-        "age_days": 2246
+        "age_days": 2247
       }
     },
     {
@@ -2100,7 +1357,7 @@
         },
         {
           "code": "established",
-          "detail": "1958",
+          "detail": "1966",
           "tone": "good"
         },
         {
@@ -2110,10 +1367,10 @@
         }
       ],
       "stats": {
-        "followers": 1958,
+        "followers": 1966,
         "following": 3,
         "public_repos": 99,
-        "age_days": 3351
+        "age_days": 3352
       }
     },
     {
@@ -2145,7 +1402,7 @@
         "followers": 631,
         "following": 16,
         "public_repos": 18,
-        "age_days": 2556
+        "age_days": 2557
       }
     },
     {
@@ -2167,7 +1424,7 @@
         "followers": 17,
         "following": 0,
         "public_repos": 9,
-        "age_days": 982
+        "age_days": 983
       }
     }
   ]
